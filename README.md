@@ -5,7 +5,7 @@ An R package for a Bayesian variable selection framework. The framework includes
 
 The package can be installed by running:
 
-> devtools::install_github("xiaotiand/ISPMRF")
+> devtools::install_github("xiaotian-stat/ISPMRF")
 
 Then run 
 
