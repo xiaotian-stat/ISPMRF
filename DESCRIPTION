@@ -1,0 +1,20 @@
+Package: ISPMRF
+Type: Package
+Title: Structured Multiple Bayesian Probit Regressions
+Version: 0.1.0
+Authors@R: person("Xiaotian", "Dai", email = "xiaotian.dai@example.org",
+    role = c("aut", "cre"))
+Description: Provides the main model fitting function for a Bayesian framework
+    with interdependent selection prior (ISP) and Markov random field (MRF)
+    priors. The package fits related high-dimensional Bayesian probit
+    regressions and implements importance-weighted leave-one-out prediction.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: Rcpp, stats
+LinkingTo: Rcpp, RcppEigen
+RoxygenNote: 7.3.2
+NeedsCompilation: yes
+Packaged: 2026-07-12 16:58:35 UTC; xiaotian
+Author: Xiaotian Dai [aut, cre]
+Maintainer: Xiaotian Dai <xiaotian.dai@example.org>

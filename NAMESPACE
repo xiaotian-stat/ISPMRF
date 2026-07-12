@@ -1,0 +1,6 @@
+useDynLib(ISPMRF, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(Main)
+export(Predict)
+S3method(print,mrf_probit)
+S3method(print,mrf_probit_loo)
